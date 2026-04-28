@@ -1,0 +1,14 @@
+# Eclipse
+.classpath
+.project
+.settings/
+.metadata/
+
+# Build output
+build/
+target/
+WebContent/WEB-INF/classes/
+
+# Database credentials
+db.properties
+*.properties
